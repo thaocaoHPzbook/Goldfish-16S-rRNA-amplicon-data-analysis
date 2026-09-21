@@ -1,4 +1,12 @@
 # Analysis of gut microbiota in Qiime2 and Rstudio/R.
+## Data source
+
+The data analyzed in this repository were obtained from a study in which I participated as a co-author:
+
+Supplementation of Rose Petal (Rosa rubiginosa L.) as a Functional Feed Additive Enhances Growth, Pigmentation, Immune Response, and Gut Health in Goldfish (Carassius auratus)
+
+Published: May 2025
+DOI: 10.21203/rs.3.rs-6598382/v1
 
 ## Workflow overview and output
 ![image](https://github.com/user-attachments/assets/406d3dd4-50f6-4f06-85dd-5a6b694dd4c3)
